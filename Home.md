@@ -4,10 +4,15 @@
 
 - [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
 
+- [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
+
+- [A Complete Theory of Deterministic Event Structures](https://core.ac.uk/download/pdf/204617804.pdf) - _Arend Rensink (CONCUR 1995)_
+  - Defines a subclass of deterministic prime event structure with general conflict. 
+
 - [Minimisation of Event Structures](https://arxiv.org/pdf/1907.07042.pdf) - _Paolo Baldan, Alessandra Raffaetà (2019)_
 
 - [Language Inclusion for Finite Prime Event Structures](https://arxiv.org/pdf/1911.06355.pdf) - _Andreas Fellner, Thorsten Tarrach, Georg Weissenbacher (VMCAI 2020)._ 
-Shows an application to mutation-based test case generation.
+  - Shows an application to mutation-based test case generation.
 
 ## Tools
 
