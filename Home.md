@@ -5,9 +5,11 @@
 - [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
 
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
+  - Definition of prime event structures with general conflict.
 
 - [A Complete Theory of Deterministic Event Structures](https://core.ac.uk/download/pdf/204617804.pdf) - _Arend Rensink (CONCUR 1995)_
-  - Defines a subclass of deterministic prime event structure with general conflict. 
+  - Defines a subclass of deterministic prime event structure with consistency predicate (dual to general conflict). 
+    Presents an equational theory for this subclass (the signature of the theory is similar to Concurrent Kleene Algebra).
 
 - [Minimisation of Event Structures](https://arxiv.org/pdf/1907.07042.pdf) - _Paolo Baldan, Alessandra Raffaetà (2019)_
 
