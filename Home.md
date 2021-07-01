@@ -16,6 +16,10 @@
 - [Language Inclusion for Finite Prime Event Structures](https://arxiv.org/pdf/1911.06355.pdf) - _Andreas Fellner, Thorsten Tarrach, Georg Weissenbacher (VMCAI 2020)._ 
   - Shows an application to mutation-based test case generation.
 
+### Pomsets
+
+- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt(1984)
+
 ## Tools
 
 - [The SAV-Science LaTeX Package](https://gitlab.mpi-sws.org/michalis/sav-science)
