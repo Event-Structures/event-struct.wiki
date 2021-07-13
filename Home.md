@@ -2,7 +2,12 @@
 
 ## Papers
 
-- [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
+### Pomsets
+
+- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt(1984)
+  - Introduction to the pomsets theory, basic definitions, examples. 
+
+### Event Structures
 
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
   - Prime event structures as a non-interleaving model for reversible computations. 
@@ -22,9 +27,9 @@
   - Study of a word membership and language inclusion problems for finite prime event structures.
   - Application to mutation-based test case generation.
 
-### Pomsets
+### Weak Memory / Relaxed Concurrency
 
-- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt(1984)
+- [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
 
 ## Tools
 
