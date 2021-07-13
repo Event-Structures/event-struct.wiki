@@ -2,10 +2,10 @@
 
 ### Pomsets
 
-- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - _V. Pratt_ (1984)
+- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - _V. Pratt (1984)_
   - Introduction to the **pomsets** , basic definitions, examples. 
 
-- [Pomsets with Boxes: Protection, Separation, and Locality in Concurrent Kleene Algebra](https://arxiv.org/pdf/1910.14384.pdf) - _Paul Brunet, David Pym_ (FSCD 2020). 
+- [Pomsets with Boxes: Protection, Separation, and Locality in Concurrent Kleene Algebra](https://arxiv.org/pdf/1910.14384.pdf) - _Paul Brunet, David Pym (FSCD 2020)_. 
   - Interesting concept of **boxes over pomsets** which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
   -  Pomset logic as a specification language for properties of programs and its relationship to **CKA**. 
 
