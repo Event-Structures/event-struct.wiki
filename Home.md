@@ -7,6 +7,10 @@
 - [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt (1984)
   - Introduction to the pomsets theory, basic definitions, examples. 
 
+- [Pomsets with Boxes: Protection, Separation, and Locality in Concurrent Kleene Algebra](https://arxiv.org/pdf/1910.14384.pdf) - Paul Brunet, David Pym (FSCD 2020). 
+  - Interesting concept of boxes over pomsets which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
+  -  Pomset logic as a specification language for properties of programs and its relationship to CKA. 
+
 ### Event Structures
 
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
