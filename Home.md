@@ -7,7 +7,7 @@
 
 - [Pomsets with Boxes: Protection, Separation, and Locality in Concurrent Kleene Algebra](https://arxiv.org/pdf/1910.14384.pdf) - Paul Brunet, David Pym (FSCD 2020). 
   - Interesting concept of **boxes over pomsets** which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
-  -  Pomset logic as a specification language for properties of programs and its relationship to CKA. 
+  -  Pomset logic as a specification language for properties of programs and its relationship to **CKA**. 
 
 ### Event Structures
 
@@ -17,24 +17,24 @@
 - [Event Structures](https://www.cl.cam.ac.uk/~gw104/Winskel1987_Chapter_EventStructures.pdf) - Glynn Winskel (1986). 
   - Definition of event structures (through consistency predicate and enabling relation). 
   - Definition of **stable event structures**, motivation, examples.  
-  - **Family of configurations**, **prime algebraic domains**, connection to Scott domains. 
-  - Denotational semantics of CCS.  
+  - **Family of configurations**, **prime algebraic domains**, connection to **Scott domains**. 
+  - Denotational semantics of **CCS**.  
 
 - [Event Structure Semantics For CCS and Related Languages](https://www.cl.cam.ac.uk/~gw104/eventStructures82.pdf) - Glynn Winskel (1983). 
   - General definition of event structures as a **family of configurations**. 
   - **cpo** (chain-complete partial order) on event structures. 
-  - Denotational semantics of CCS. 
+  - Denotational semantics of **CCS**. 
 
 - [Bundle Event Structures and CCSP](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.64.692&rep=rep1&type=pdf) - Rob van Glabbeek and Frits Vaandrager (CONCUR 2003).
   - Definition of **bundle event structures**.
-  - Denotational semantics of CCSP (CCS + CSP). 
+  - Denotational semantics of **CCSP** (**CCS** + **CSP**). 
 
 - [Flow models of distributed computations: event structures and nets](https://hal.inria.fr/inria-00075080/document) - Gérard Boudol, Ilaria Castellani (1991).
   - **Flow event structures**, connection to prime, bundle, and stable event structures, connection to Petri Nets. 
 
 - [Flow models of distributed computations: three equivalent semantics for CCS](http://www-sop.inria.fr/members/Ilaria.Castellani/flowmodels-infcomp94.pdf) - Gérard Boudol, Ilaria Castellani (1994).
 
-  - Denotational semantics of CCS in terms of **flow event structures**.
+  - Denotational semantics of **CCS** in terms of **flow event structures**.
 
 - [Global types and event structure semantics for asynchronous multiparty sessions](https://arxiv.org/pdf/2102.00865.pdf) - Ilaria Castellani, Mariangiola Dezani-Ciancaglini, Paola Giannini (2021).
   - Application of **flow event structures** to **session types**.
