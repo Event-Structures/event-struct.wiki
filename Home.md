@@ -13,6 +13,15 @@
 
 ### Event Structures
 
+- [Event Structures](https://depend.cs.uni-saarland.de/fileadmin/user_upload/depend/neuhaeusser/concurrency_seminar_2011/event_structures.pdf) - Markus Hoffmann. 
+  - Very gentle introduction to event structures (prime and stable). 
+
+- [Event Structures](https://www.cl.cam.ac.uk/~gw104/Winskel1987_Chapter_EventStructures.pdf) - Glynn Winskel. 
+  - Definition of event structures (through consistency predicate and enabling relation). 
+  - Definition of stable event structures, motivation, examples.  
+  - Family of configurations, prime algebraic domains, connection to Scott theory of domains. 
+  - Denotational semantics of CCS.  
+
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
   - Prime event structures as a non-interleaving model for reversible computations. 
   - Definition of prime event structures with general conflict.
