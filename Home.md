@@ -69,7 +69,7 @@
   - Interesting insights on the modeling name (and data?) passing in event structures, might be relevant for modeling read-from relation in weak memory models.
 
 - [Domains and Event Structures for Fusions](https://arxiv.org/pdf/1701.02394.pdf) - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
-  - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to encode directly disjunctive causality. Example of application to the semantics of **pi-calculus**.
+  - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to directly encode disjunctive causality. Example of application to the semantics of **pi-calculus**.
  
 ### Concurrent Kleene Algebra
 
