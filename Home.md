@@ -45,7 +45,7 @@
 
 - [A Complete Theory of Deterministic Event Structures](https://core.ac.uk/download/pdf/204617804.pdf) - _Arend Rensink (CONCUR 1995)_.
   - Subclass of **deterministic prime event structures**.
-  - Sound and complete equational theory for deterministic event structures (the signature of the theory is similar to CKA).
+  - Sound and complete equational theory for deterministic event structures (the signature of the theory is similar to **CKA**).
   - Definition of **prime event structure with consistency predicate** (dual to general conflict). 
 
 - [Minimisation of Event Structures](https://arxiv.org/pdf/1907.07042.pdf) - _Paolo Baldan, Alessandra Raffaetà (2019)_.
