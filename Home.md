@@ -4,7 +4,7 @@
 
 ### Pomsets
 
-- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt(1984)
+- [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt (1984)
   - Introduction to the pomsets theory, basic definitions, examples. 
 
 ### Event Structures
