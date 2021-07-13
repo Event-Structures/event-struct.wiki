@@ -32,6 +32,9 @@
 - [Flow models of distributed computations: event structures and nets](https://hal.inria.fr/inria-00075080/document) - Gérard Boudol, Ilaria Castellani (1991).
   - **Flow event structures**, connection to prime, bundle, and stable event structures, connection to Petri Nets. 
 
+- [Global types and event structure semantics for asynchronous multiparty sessions](https://arxiv.org/pdf/2102.00865.pdf) - Ilaria Castellani, Mariangiola Dezani-Ciancaglini, Paola Giannini (2021).
+  - Application of **flow event structures** to **session types**.
+
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
   - Prime event structures as a non-interleaving model for reversible computations. 
   - Definition of **prime event structures with general conflict**.
