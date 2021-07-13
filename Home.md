@@ -25,6 +25,9 @@
   - **cpo** (chain-complete partial order) on event structures. 
   - Denotational semantics of CCS. 
 
+- [Flow models of distributed computations: event structures and nets](https://hal.inria.fr/inria-00075080/document) - Gérard Boudol, Ilaria Castellani (1991).
+  - **Flow event structures**, connection to prime, bundle, and stable event structures, connection to Petri Nets. 
+
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
   - Prime event structures as a non-interleaving model for reversible computations. 
   - Definition of **prime event structures with general conflict**.
