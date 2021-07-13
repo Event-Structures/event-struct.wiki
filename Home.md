@@ -25,6 +25,10 @@
   - **cpo** (chain-complete partial order) on event structures. 
   - Denotational semantics of CCS. 
 
+- [Bundle Event Structures and CCSP](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.64.692&rep=rep1&type=pdf) - Rob van Glabbeek and Frits Vaandrager (CONCUR 2003).
+  - Definition of **bundle event structures**.
+  - Denotational semantics of CCSP (CCS + CSP). 
+
 - [Flow models of distributed computations: event structures and nets](https://hal.inria.fr/inria-00075080/document) - Gérard Boudol, Ilaria Castellani (1991).
   - **Flow event structures**, connection to prime, bundle, and stable event structures, connection to Petri Nets. 
 
