@@ -33,7 +33,7 @@
 
 ### Concurrent Kleene Algebra
 
-- [Brzozowski Goes ConcurrentA Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017).
+- [Brzozowski Goes Concurrent: A Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017).
   - Operational and denotational model (based on series-parallel pomset languages) for the bi-Kleene Algebra. 
   - Kleene Theorem for weak bi-Kleene Algebra (i.e. CKA without parallel star and exchange law). 
 
