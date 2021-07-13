@@ -14,6 +14,9 @@
   - Definition of prime event structure with consistency predicate (dual to general conflict). 
 
 - [Minimisation of Event Structures](https://arxiv.org/pdf/1907.07042.pdf) - _Paolo Baldan, Alessandra Raffaetà (2019)_
+  - Theory of minimization of event structures, that is construction of a minimal event structure equivalent to the original (by hereditary history preserving bisimilarity). 
+  - Formal definitions of various classes of event structures: poset (family of configurations), prime, asymmetric, bundle, flow. 
+  - Formal definition of (hereditary) history preserving bisimulation.
 
 - [Language Inclusion for Finite Prime Event Structures](https://arxiv.org/pdf/1911.06355.pdf) - _Andreas Fellner, Thorsten Tarrach, Georg Weissenbacher (VMCAI 2020)._ 
   - Shows an application to mutation-based test case generation.
