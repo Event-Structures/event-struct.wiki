@@ -20,7 +20,7 @@
 
 - [Language Inclusion for Finite Prime Event Structures](https://arxiv.org/pdf/1911.06355.pdf) - _Andreas Fellner, Thorsten Tarrach, Georg Weissenbacher (VMCAI 2020)._ 
   - Study of a word membership and language inclusion problems for finite prime event structures.
-  - Shows an application to mutation-based test case generation.
+  - Application to mutation-based test case generation.
 
 ### Pomsets
 
