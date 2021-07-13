@@ -5,36 +5,36 @@
 ### Pomsets
 
 - [The pomset model of parallel processes: Unifying the temporal and the spatial](https://link.springer.com/chapter/10.1007/3-540-15670-4_9) - V. Pratt (1984)
-  - Introduction to the pomsets theory, basic definitions, examples. 
+  - Introduction to the **pomsets** , basic definitions, examples. 
 
 - [Pomsets with Boxes: Protection, Separation, and Locality in Concurrent Kleene Algebra](https://arxiv.org/pdf/1910.14384.pdf) - Paul Brunet, David Pym (FSCD 2020). 
-  - Interesting concept of boxes over pomsets which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
+  - Interesting concept of **boxes over pomsets** which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
   -  Pomset logic as a specification language for properties of programs and its relationship to CKA. 
 
 ### Event Structures
 
 - [Event Structures](https://depend.cs.uni-saarland.de/fileadmin/user_upload/depend/neuhaeusser/concurrency_seminar_2011/event_structures.pdf) - Markus Hoffmann. 
-  - Very gentle introduction to event structures (prime and stable). 
+  - Very gentle introduction to **prime and stable event structures**. 
 
 - [Event Structures](https://www.cl.cam.ac.uk/~gw104/Winskel1987_Chapter_EventStructures.pdf) - Glynn Winskel. 
   - Definition of event structures (through consistency predicate and enabling relation). 
-  - Definition of stable event structures, motivation, examples.  
-  - Family of configurations, prime algebraic domains, connection to Scott theory of domains. 
+  - Definition of **stable event structures**, motivation, examples.  
+  - **Family of configurations**, **prime algebraic domains**, connection to Scott domains. 
   - Denotational semantics of CCS.  
 
 - [Reversibility and Models for Concurrency](https://core.ac.uk/download/pdf/82065185.pdf) - _Iain Phillips, Irek Ulidowski (ENTCS 2007)_
   - Prime event structures as a non-interleaving model for reversible computations. 
-  - Definition of prime event structures with general conflict.
+  - Definition of **prime event structures with general conflict**.
 
 - [A Complete Theory of Deterministic Event Structures](https://core.ac.uk/download/pdf/204617804.pdf) - _Arend Rensink (CONCUR 1995)_
-  - Subclass of deterministic event structures.
+  - Subclass of **deterministic prime event structures**.
   - Sound and complete equational theory for deterministic event structures (the signature of the theory is similar to CKA).
-  - Definition of prime event structure with consistency predicate (dual to general conflict). 
+  - Definition of **prime event structure with consistency predicate** (dual to general conflict). 
 
 - [Minimisation of Event Structures](https://arxiv.org/pdf/1907.07042.pdf) - _Paolo Baldan, Alessandra Raffaetà (2019)_
   - Theory of minimization of event structures, that is construction of a minimal event structure equivalent to the original (by hereditary history preserving bisimilarity). 
-  - Formal definitions of various classes of event structures: poset, prime, asymmetric, bundle, flow. 
-  - Formal definition of (hereditary) history preserving bisimulation.
+  - Formal definitions of various classes of event structures: **poset**, **prime**, **asymmetric**, **bundle**, **flow**. 
+  - Formal definition of **(hereditary) history preserving bisimulation**.
 
 - [Language Inclusion for Finite Prime Event Structures](https://arxiv.org/pdf/1911.06355.pdf) - _Andreas Fellner, Thorsten Tarrach, Georg Weissenbacher (VMCAI 2020)._ 
   - Study of a word membership and language inclusion problems for finite prime event structures.
@@ -43,7 +43,7 @@
 ### Concurrent Kleene Algebra
 
 - [Brzozowski Goes Concurrent: A Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017).
-  - Operational and denotational model (based on series-parallel pomset languages) for the bi-Kleene Algebra. 
+  - Operational and denotational model (based on series-parallel pomset languages) for the **bi-Kleene Algebra**. 
   - Kleene Theorem for weak bi-Kleene Algebra (i.e. CKA without parallel star and exchange law). 
 
 ### Weak Memory / Relaxed Concurrency
