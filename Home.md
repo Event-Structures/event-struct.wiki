@@ -57,6 +57,12 @@
   - Study of a word membership and language inclusion problems for finite prime event structures.
   - Application to mutation-based test case generation.
 
+- [https://arxiv.org/pdf/1908.08636.pdf](https://arxiv.org/pdf/1908.08636.pdf) - Daniele Gorla, Ivano Salvo, Adolfo Piperno (JLAMP 2021). 
+
+  - Study of various types of equivalences between event structures. 
+  - Definition of **elementary event structures** and **coherence spaces**.
+  - Definition of various types of bisimulations: **interleaving bisimulation**, **step bisimulation**, **pomset bisimulation**, **history preserving bisimulation**.
+ 
 ### Concurrent Kleene Algebra
 
 - [Brzozowski Goes Concurrent: A Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017).
