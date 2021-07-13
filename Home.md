@@ -32,6 +32,10 @@
 - [Flow models of distributed computations: event structures and nets](https://hal.inria.fr/inria-00075080/document) - Gérard Boudol, Ilaria Castellani (1991).
   - **Flow event structures**, connection to prime, bundle, and stable event structures, connection to Petri Nets. 
 
+- [Flow models of distributed computations: three equivalent semantics for CCS](http://www-sop.inria.fr/members/Ilaria.Castellani/flowmodels-infcomp94.pdf) - Gérard Boudol, Ilaria Castellani (1994).
+
+  - Denotational semantics of CCS in terms of **flow event structures**.
+
 - [Global types and event structure semantics for asynchronous multiparty sessions](https://arxiv.org/pdf/2102.00865.pdf) - Ilaria Castellani, Mariangiola Dezani-Ciancaglini, Paola Giannini (2021).
   - Application of **flow event structures** to **session types**.
 
