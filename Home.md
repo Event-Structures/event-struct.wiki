@@ -57,11 +57,19 @@
   - Study of a word membership and language inclusion problems for finite prime event structures.
   - Application to mutation-based test case generation.
 
-- [https://arxiv.org/pdf/1908.08636.pdf](https://arxiv.org/pdf/1908.08636.pdf) - _Daniele Gorla, Ivano Salvo, Adolfo Piperno (JLAMP 2021)_. 
+- [Conflict vs causality in event structures](https://arxiv.org/pdf/1908.08636.pdf) - _Daniele Gorla, Ivano Salvo, Adolfo Piperno (JLAMP 2021)_. 
 
   - Study of various types of equivalences between event structures. 
   - Definition of **elementary event structures** and **coherence spaces**.
   - Definition of various types of bisimulations: **interleaving bisimulation**, **step bisimulation**, **pomset bisimulation**, **history preserving bisimulation**.
+
+- (Event Structure Semantics of Parallel Extrusionin the pi-calculus)[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.830.982&rep=rep1&type=pdf] - _Silvia Crafa, Daniele Varacca, and Nobuko Yoshida (FSTTCS 2012)_.
+
+  - Denotational semantics of **pi-calculus** in terms of prime event structures with bound names. 
+  - Interesting insights on the modeling name (and data?) passing in event structures, might be relevant for modeling read-from relation in weak memory models.
+
+- (Domains and Event Structures for Fusions)[https://arxiv.org/pdf/1701.02394.pdf] - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
+  - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to encode directly disjunctive causality. Example of application to the semantics of **pi-calculus**.
  
 ### Concurrent Kleene Algebra
 
