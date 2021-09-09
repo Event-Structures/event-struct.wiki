@@ -83,7 +83,7 @@
 
 ### Misc
 
-- [Relationships between models of concurrency](https://eprints.soton.ac.uk/261948/1/REX.pdf) - _M. Nielsen, V. Sassone, G. Winskel._ 
+- [Relationships between models of concurrency](https://eprints.soton.ac.uk/261948/1/REX.pdf) - _M. Nielsen, V. Sassone, G. Winskel._ ([another version](https://pure.au.dk/portal/files/22732016/PB-463.pdf))
   - Very useful paper which establishes a connection between several models of concurrency: **labelled transition systems**, **asynchronous labelled transition systems**, **synchronisation trees**, **trace languages**, **Mazurkiewicz trace languages** (a.k.a **trace languages with independence relation**), **prime event structures**, **Petri nets**.
 
 ## Tools
