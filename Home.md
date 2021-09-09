@@ -68,7 +68,7 @@
   - Denotational semantics of **pi-calculus** in terms of prime event structures with bound names. 
   - Interesting insights on the modeling name (and data?) passing in event structures, might be relevant for modeling read-from relation in weak memory models.
 
-- [Primealgebraicity](https://core.ac.uk/download/pdf/82572281.pdf) - _G. Winskel_
+- [Prime algebraicity](https://core.ac.uk/download/pdf/82572281.pdf) - _G. Winskel_
   - Theory of **prime algebraic domains**, its relationship to **prime event structures with consistency predicate**.
 
 - [Domains and Event Structures for Fusions](https://arxiv.org/pdf/1701.02394.pdf) - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
