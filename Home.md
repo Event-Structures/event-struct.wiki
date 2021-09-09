@@ -69,7 +69,7 @@
   - Interesting insights on the modeling name (and data?) passing in event structures, might be relevant for modeling read-from relation in weak memory models.
 
 - [Primealgebraicity](https://core.ac.uk/download/pdf/82572281.pdf) - _G. Winskel_
-  - Theory of **prime algebraic domains**, its relationship to **prime event structures with general conflict**.
+  - Theory of **prime algebraic domains**, its relationship to **prime event structures with consistency predicate**.
 
 - [Domains and Event Structures for Fusions](https://arxiv.org/pdf/1701.02394.pdf) - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
   - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to directly encode disjunctive causality. Example of application to the semantics of **pi-calculus**.
