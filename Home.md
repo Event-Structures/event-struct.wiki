@@ -70,7 +70,7 @@
 
 - [Domains and Event Structures for Fusions](https://arxiv.org/pdf/1701.02394.pdf) - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
   - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to directly encode disjunctive causality. Example of application to the semantics of **pi-calculus**.
- 
+
 ### Concurrent Kleene Algebra
 
 - [Brzozowski Goes Concurrent: A Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - _T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017)_.
@@ -80,6 +80,11 @@
 ### Weak Memory / Relaxed Concurrency
 
 - [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
+
+### Misc
+
+- [Relationships between models of concurrency](https://eprints.soton.ac.uk/261948/1/REX.pdf) - _M. Nielsen, V. Sassone, G. Winskel._ 
+  - Very useful paper which establishes a connection between several models of concurrency: **labelled transition systems**, **asynchronous labelled transition systems**, **synchronisation trees**, **trace languages**, **Mazurkiewicz trace languages** (a.k.a **trace languages with independence relation**), **prime event structures**, **Petri nets**.
 
 ## Tools
 
