@@ -83,11 +83,14 @@
 ### Relaxed Concurrency
 
 - [Making Linearizability Compositional for Partially Ordered Executions](https://eprints.whiterose.ac.uk/136601/1/IFM-2018-full.pdf) - 
-_Simon Doherty, Brijesh Dongol, Heike Wehrheim, John Derrick_. 
+_Simon Doherty, Brijesh Dongol, Heike Wehrheim, John Derrick (iFM 2018)_. 
   - Defines a notion of **causal linearizability**, an adoption of *linearizability* to relaxed memory models (i.e. when there is no total order on the events of the system). Proves that causal linearizability is composable. 
 
-- [Causal Consistency: Beyond Memory](https://core.ac.uk/download/pdf/52993336.pdf) - _Matthieu Perrin, Achour Mostefaoui, Claude Jard_
-  - Defines **sequential consistency**, **causal consistency**, **causal convergence** **weak causal consistency**, and **pipelined conistency** with respect to arbitrary transition system. 
+- [Causal Consistency: Beyond Memory](https://core.ac.uk/download/pdf/52993336.pdf) - _Matthieu Perrin, Achour Mostefaoui, Claude Jard (PPoPP 2016)_
+  - Defines **sequential consistency**, **causal consistency**, **causal convergence** **weak causal consistency**, and **pipelined conistency** with respect to (sequential) transition system. 
+
+- [Eventual Consistency for CRDTs](http://fpl.cs.depaul.edu/jriely/papers/2018-esop.pdf) - _Radha Jagadeesan and James Riely (ESOP 2018)_ 
+  - Defines validity of **conflict-free replicated datatypes** with respect to (sequential) transition system. 
 
 - [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
 
