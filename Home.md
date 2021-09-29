@@ -80,7 +80,11 @@
   - Operational and denotational model (based on series-parallel pomset languages) for the **bi-Kleene Algebra**. 
   - Kleene Theorem for weak bi-Kleene Algebra (i.e. CKA without parallel star and exchange law). 
 
-### Weak Memory / Relaxed Concurrency
+### Relaxed Concurrency
+
+- [Making Linearizability Compositional for Partially Ordered Executions](https://eprints.whiterose.ac.uk/136601/1/IFM-2018-full.pdf) - 
+_Simon Doherty, Brijesh Dongol, Heike Wehrheim, John Derrick_. 
+  - Defines a notion of *causal linearizability*, an adoption of *linearizability* to relaxed memory models (i.e. when there is no total order on the events of the system). Proves that causal linearizability is composable. 
 
 - [Weak Memory Bibliography](https://gitlab.mpi-sws.org/michalis/wmbib) list
 
