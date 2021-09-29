@@ -80,6 +80,10 @@
   - Operational and denotational model (based on series-parallel pomset languages) for the **bi-Kleene Algebra**. 
   - Kleene Theorem for weak bi-Kleene Algebra (i.e. CKA without parallel star and exchange law). 
 
+- [On Decidability of Concurrent Kleene Algebra](https://hal.archives-ouvertes.fr/hal-01558108/document) - _Paul Brunet, Damien Pous, Georg Struth (CONCUR 2017)_
+  - Yet another operational model for **bi-Kleene Algebras** based on **Petri nets**. 
+  - Decidability results of equivalence and refinement checking for bi-Kleene Algebras.
+
 ### Relaxed Concurrency
 
 - [Making Linearizability Compositional for Partially Ordered Executions](https://eprints.whiterose.ac.uk/136601/1/IFM-2018-full.pdf) - 
