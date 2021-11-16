@@ -78,7 +78,7 @@
   - Definitions of **operationally deterministic event structure**, **causally deterministic event structure**, **autoconcurrency**.
 
 - [Determinism -> (event structure isomorphism = step sequence equivalence)](http://groups.csail.mit.edu/tds/papers/Vaandrager/TCS91.pdf) - _Frits Vaandrager (TCS 1991)_. 
-  - Proofs that for **operationally deterministic event structures** various **equivalences (language, pomset, bisimulation, isomorphism) coincides**. 
+  - Proofs that for **operationally deterministic event structures** various equivalence relations (language, pomset, bisimulation, isomorphism) coincide. 
 
 ### Concurrent Kleene Algebra
 
