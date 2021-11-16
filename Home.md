@@ -74,6 +74,12 @@
 - [Domains and Event Structures for Fusions](https://arxiv.org/pdf/1701.02394.pdf) - _Paolo Baldan, Andrea Corradini, Fabio Gadducci (LICS 2017)_. 
   - Definition of **connected event structures** and **weak prime domains** which generalize stable event structures and allow to directly encode disjunctive causality. Example of application to the semantics of **pi-calculus**.
 
+- [Denotational Causal and Operational Determinism in Event Structures](https://ris.utwente.nl/ws/portalfiles/portal/6126862/CAAP96.pdf) - _Arend Rensink (CTAP 1996)_. 
+  - Definitions of **operationally deterministic event structure**, **causally deterministic event structure**, **autoconcurrency**.
+
+- [Determinism -> (event structure isomorphism = step sequence equivalence)](http://groups.csail.mit.edu/tds/papers/Vaandrager/TCS91.pdf) - _Frits Vaandrager (TCS 1991)_. 
+  - Proofs that for **operationally deterministic event structures** various **equivalences (language, pomset, bisimulation, isomorphism) coincides**. 
+
 ### Concurrent Kleene Algebra
 
 - [Brzozowski Goes Concurrent: A Kleene Theorem for Pomset Languages](http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2017/7791/pdf/LIPIcs-CONCUR-2017-25.pdf) - _T. Kappé, P. Brunet, B. Luttik, A. Silva, F. Zanasi (CONCUR 2017)_.
