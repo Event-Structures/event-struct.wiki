@@ -110,6 +110,7 @@ _Simon Doherty, Brijesh Dongol, Heike Wehrheim, John Derrick (iFM 2018)_.
   - Very useful paper that establishes a connection between several models of concurrency: **labelled transition systems**, **asynchronous labelled transition systems**, **synchronisation trees**, **trace languages**, **Mazurkiewicz trace languages** (a.k.a **trace languages with independence relation**), **prime event structures**, **Petri nets**.
 
 - [Deterministic Behavioural Models for Concurrency](https://core.ac.uk/download/pdf/1505438.pdf) - _V. Sassone, M. Nielsen, G. Winskel_
+  - Paper establishes a connection between **deterministic event structures**, **deterministic pomset languages**, and **generalized Mazurkiewicz trace languages** (where independence relation is parametrized by a context).
 
 ## Tools
 
