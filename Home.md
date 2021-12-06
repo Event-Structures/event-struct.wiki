@@ -9,6 +9,9 @@
   - Interesting concept of **boxes over pomsets** which are used to enforce certain forms of non-interference and prohibit some interleavings. Can be useful to model various atomicity primitives.
   -  Pomset logic as a specification language for properties of programs and its relationship to **CKA**. 
 
+- [Trade-offs in true concurrency: Pomsets and Mazurkiewicz traces] - _Bard Bloom and Marta Kwiatkowska (ICMFPS 1991)_
+  - Relationship between **pomset languages** and **Mazurkiewicz traces**.
+
 ### Event Structures
 
 - [Event Structures](https://depend.cs.uni-saarland.de/fileadmin/user_upload/depend/neuhaeusser/concurrency_seminar_2011/event_structures.pdf) - _Markus Hoffmann_. 
