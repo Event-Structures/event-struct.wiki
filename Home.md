@@ -46,7 +46,7 @@
   - Prime event structures as a non-interleaving model for reversible computations. 
   - Definition of **prime event structures with general conflict**.
 
-- [A Complete Theory of Deterministic Event Structures](https://core.ac.uk/download/pdf/204617804.pdf) - _Arend Rensink (CONCUR 1995)_.
+- [A Complete Theory of Deterministic Event Structures](https://ris.utwente.nl/ws/files/6126902/Concur95-de.pdf) - _Arend Rensink (CONCUR 1995)_.
   - Subclass of **deterministic prime event structures**.
   - Sound and complete equational theory for deterministic event structures (the signature of the theory is similar to **CKA**).
   - Definition of **prime event structure with consistency predicate** (dual to general conflict). 
