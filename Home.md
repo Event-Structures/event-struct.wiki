@@ -109,7 +109,7 @@ _Simon Doherty, Brijesh Dongol, Heike Wehrheim, John Derrick (iFM 2018)_.
 
 ### Misc
 
-- [Relationships between models of concurrency](https://eprints.soton.ac.uk/261948/1/REX.pdf) - _M. Nielsen, V. Sassone, G. Winskel._ ([another version](https://pure.au.dk/portal/files/22732016/PB-463.pdf))
+- [Relationships between models of concurrency](https://eprints.soton.ac.uk/261948/1/REX.pdf) - _M. Nielsen, V. Sassone, G. Winskel._ ([another version](https://www.irif.fr/~mellies//mpri/mpri-ens/articles/winskel-nielsen-models-for-concurrency.pdf))
   - Very useful paper that establishes a connection between several models of concurrency: **labelled transition systems**, **asynchronous labelled transition systems**, **synchronisation trees**, **trace languages**, **Mazurkiewicz trace languages** (a.k.a **trace languages with independence relation**), **prime event structures**, **Petri nets**.
 
 - [Deterministic Behavioural Models for Concurrency](https://core.ac.uk/download/pdf/1505438.pdf) - _V. Sassone, M. Nielsen, G. Winskel_
